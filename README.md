@@ -1,1 +1,1 @@
-[![GitHub statistics](assets/github-stats-f2bd76783662.svg)](https://github.com/FilipNowakowicz?tab=repositories)
+[![GitHub statistics](assets/github-stats-8e0ae3fdd23d.svg)](https://github.com/FilipNowakowicz?tab=repositories)
